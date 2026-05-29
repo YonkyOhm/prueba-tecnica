@@ -1,3 +1,30 @@
+# Prueba Técnica: Front-End React Developer
+
+## Descripción del Proyecto
+Esta es la resolución de la prueba técnica para el puesto de Desarrollador Front-End. Consiste en la maquetación de la interfaz proporcionada en el diseño de referencia ([Figma/PDF]), aplicando las mejores prácticas de arquitectura de componentes, limpieza de código y diseño fluido en React.
+
+## Tecnologías Utilizadas
+* **React 19** 
+* **CSS Modules** / **Styled Components** 
+* **HTML** 
+
+## Estructura del Proyecto
+El proyecto sigue una estructura modular y escalable:
+* `/src/assets`: Recursos estáticos (imágenes, iconos).
+* `/src/components`: Componentes del proyecto prueba tecnica y reutilizables (Botones, Tarjetas).
+* `/src/pages`: Vistas o secciones principales de la aplicación.
+* `/src/styles`: Estilos globales y variables de diseño (Colores, tipografías).
+
+## ⚙️ Instrucciones de Instalación y Ejecución
+
+Sigue estos pasos para ejecutar el proyecto de forma local:
+
+1. **Clonar el repositorio:**
+git clone https://github.com/YonkyOhm/prueba-tecnica.git
+
+2. **Instalar la dependencias 
+npm intall
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
